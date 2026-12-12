@@ -1,5 +1,6 @@
-# 08 · Customer Segmentation & RFM Analysis
+# 28 · Customer Segmentation & RFM Analysis
 
+[Download the Excel workbook](./08_Customer_Segmentation_RFM.xlsx)
 
 ## Business question
 
@@ -39,20 +40,18 @@ The analysis covers **2,768 synthetic retail orders** for **480 fictional shoppe
 
 Precedence is explicit: no purchases → Not eligible; recent, high-frequency and high-value → Champions; active repeat buyers → Loyal; recent low-frequency → New or promising; more than 180 days since last purchase → Dormant; lapsed repeat → At risk; otherwise → Needs attention. Thresholds are editable on Rules. Review how results change at an earlier snapshot date and keep the recency thresholds increasing.
 
-## Refresh and verification
+## Open and refresh
 
 1. To test a scenario, change Dashboard!D5 or the snapshot and cutoffs on Rules. The dashboard and formula-based reports recalculate.
 2. Edit order amounts, refunds or dates within the saved customer blocks. Keep the existing customer IDs and block boundaries; the order block lookup trades unrestricted row moves for fast recalculation. Do not sort the physical rows into a different grouping. If adding customers or rows, extend each affected customer formula block, source table, report, and check range; update the native pivot source and rebase the snapshot controls if replacing the dataset. Date edits use the current snapshot's cutoff and the available history only.
-3. Use Data → Refresh All for the separate PivotTables. Dashboard filtering uses a dropdown, not a slicer. Live PivotTable refresh was not tested in Excel Desktop.
-4. Eight workbook checks pass in the saved sample. The all-region dashboard reconciles to ₹10,001,886. Switching to North recalculated the dashboard to ₹2,451,415, matching an independent sum; the saved view was restored to All. No cached formula errors were detected.
+3. Use Data → Refresh All for the separate PivotTables. Dashboard filtering uses a dropdown, not a slicer.
 
+## Verification
 
-## Source data and verification
+Eight workbook checks passed in the saved model. The all-region dashboard reconciles to ₹1,00,01,886. I switched the region to North and matched the dashboard total of ₹24,51,415 to an independent sum. I then reset the dashboard to All. I found no formula errors in the saved results.
 
-[Source table CSV](data/orders.csv) contains 2,768 rows exported from the workbook. Calculated fields, where present, are exported as values. The original workbook remains the working model and preserves native Excel components. Package inspection found 2 PivotTable definitions and 0 slicer container part(s); this does not establish successful Desktop Excel refresh or interactivity.
+I did not verify recalculation, PivotTable refresh or interactive controls in Excel 365 Desktop.
 
-## Final formatting and verification
+## Data export
 
-Cell fonts use Arial (10 pt for normal data; larger headings and KPI text retained). Freeze panes removed. Original chart, PivotTable and slicer package parts are preserved byte-for-byte. The supplied formula caches contain no Excel error cells. No fresh formula-level audit, live pivot refresh or slicer interaction test was performed.
-
-[Download the Excel workbook](./08_Customer_Segmentation_RFM.xlsx)
+[Source table CSV](data/orders.csv) contains 2,768 rows exported from the workbook. Calculated fields, where present, are exported as values.
