@@ -1,10 +1,12 @@
 # 34 · Pharma Distribution Analytics
 
+**Problem solved:** Shows which suppliers, channels and therapy categories have more returns or expiry exposure in shipped batches.
+
 [Download the Excel workbook](./14_Pharma_Distribution_Analytics.xlsx)
 
-## Business question and scope
+## Reporting scope
 
-Compare expiry exposure and returns by therapy, sales channel and supplier. Expiry exposure refers to the shipped batches in the sample, not current stock-on-hand.
+Expiry exposure refers to the shipped batches in the sample, not current stock-on-hand.
 
 **Data:** 1,800 synthetic records. `Record_ID` is a generated unique row identifier. The records do not contain real identifiers or rely on external data connections.
 

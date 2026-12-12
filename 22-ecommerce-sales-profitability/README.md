@@ -1,10 +1,12 @@
 # 22 · Sales & Profitability Analytics
 
+**Problem solved:** Shows whether the channels with the most sales also earn the strongest contribution after discounts, refunds and costs.
+
 [Download the Excel workbook](./02_Sales_Profitability_Synthetic.xlsx)
 
-## Business question
+## Reporting scope
 
-Do the channels that generate the most sales also deliver the best contribution margin? Use the dashboard to compare FY 2025 results by sales channel, region and product category.
+Use the dashboard to compare FY 2025 results by sales channel, region and product category.
 
 **Data:** 1,260 independently generated, fictional order lines (one per order). All prices and costs are in INR, excluding tax. The records do not contain names or contact details and the workbook uses no live connections.
 

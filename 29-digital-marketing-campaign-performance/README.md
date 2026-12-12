@@ -1,10 +1,12 @@
 # 29 · Digital Marketing & Campaign Performance
 
+**Problem solved:** Shows which marketing channels drive conversions at lower cost and generate more attributed revenue per rupee spent.
+
 [Download the Excel workbook](./09_Digital_Marketing_Performance.xlsx)
 
-## Business question and scope
+## Reporting scope
 
-Compare channel spend, weighted acquisition cost, conversion rate and return on ad spend. Net return is attributed revenue less ad spend; it excludes other commercial costs and does not estimate incrementality.
+Net return is attributed revenue less ad spend; it excludes other commercial costs and does not estimate incrementality.
 
 **Data:** 1,800 synthetic records. `Record_ID` is a generated unique row identifier. The records do not contain real identifiers or rely on external data connections.
 

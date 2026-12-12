@@ -1,10 +1,12 @@
 # 25 · Employee Attrition & Workforce
 
+**Problem solved:** Shows where employee exits are concentrated and which groups warrant a closer look at overtime and engagement.
+
 [Download the Excel workbook](./05_Employee_Attrition_Workforce.xlsx)
 
-## Business question and scope
+## Reporting scope
 
-Compare exit share by department, job level and work model, then examine overtime and engagement alongside it. Exit share is exits divided by cohort records; it is not annualized employee attrition, and the analysis does not establish causation.
+Exit share is exits divided by cohort records; it is not annualized employee attrition, and the analysis does not establish causation.
 
 **Data:** 3,000 synthetic records. `Record_ID` is a generated unique row identifier. The records do not contain real identifiers or rely on external data connections.
 

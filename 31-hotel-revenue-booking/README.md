@@ -1,10 +1,12 @@
 # 31 · Hotel Booking & Revenue
 
+**Problem solved:** Shows which booking channels and room types have more cancellations and how much booking revenue remains.
+
 [Download the Excel workbook](./11_Hotel_Booking_Revenue.xlsx)
 
-## Business question and scope
+## Reporting scope
 
-Compare cancellation and realized booking revenue across booking channels and room types. There is no available-room inventory. The workbook does not report occupancy or RevPAR.
+There is no available-room inventory. The workbook does not report occupancy or RevPAR.
 
 **Data:** 1,800 synthetic records. `Record_ID` is a generated unique row identifier. The records do not contain real identifiers or rely on external data connections.
 

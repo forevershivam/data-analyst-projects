@@ -1,10 +1,12 @@
 # 32 · Portfolio Trade Performance
 
+**Problem solved:** Compares hypothetical trading strategies by after-fee results and performance against a synthetic benchmark.
+
 [Download the Excel workbook](./12_Portfolio_Trade_Performance.xlsx)
 
-## Business question and scope
+## Reporting scope
 
-Compare closed hypothetical trades after fees, including the capital-weighted return and synthetic benchmark P&L. This is not historical market data, a time-weighted portfolio return, or investment advice.
+This is not historical market data, a time-weighted portfolio return, or investment advice.
 
 **Data:** 1,800 synthetic records. `Record_ID` is a generated unique row identifier. The records do not contain real identifiers or rely on external data connections.
 

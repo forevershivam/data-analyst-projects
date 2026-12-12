@@ -1,10 +1,12 @@
 # 26 · Supply Chain & Logistics
 
+**Problem solved:** Identifies carrier and service combinations with frequent delays or higher freight costs per kilometre.
+
 [Download the Excel workbook](./06_Supply_Chain_Logistics.xlsx)
 
-## Business question and scope
+## Reporting scope
 
-Look for service and carrier combinations with higher delays or freight costs per kilometre. Late freight is spend on late shipments, not a contractual penalty. This is a shipment-level case, not order-level OTIF.
+Late freight is spend on late shipments, not a contractual penalty. This is a shipment-level case, not order-level OTIF.
 
 **Data:** 4,000 synthetic records. `Record_ID` is a generated unique row identifier. The records do not contain real identifiers or rely on external data connections.
 

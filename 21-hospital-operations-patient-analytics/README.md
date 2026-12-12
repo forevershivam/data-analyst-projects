@@ -1,10 +1,8 @@
 # 21 · Hospital Operations & Patient Analytics
 
+**Problem solved:** Shows which departments and months have long waits or high cancellations, and where billed amounts are not being collected.
+
 [Excel workbook](01_Hospital_Analytics_Excel.xlsx) · Excel 365 · Jan–Dec 2025 · INR
-
-## Business question
-
-How do visit volume, average wait, cancellations, billing and collections vary by month and department?
 
 ## Data and workbook guide
 

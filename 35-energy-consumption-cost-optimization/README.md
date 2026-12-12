@@ -1,10 +1,12 @@
 # 35 · Energy Consumption & Cost Optimization
 
+**Problem solved:** Identifies sites, shifts and energy sources that exceed consumption targets and estimates energy costs.
+
 [Download the Excel workbook](./15_Energy_Cost_Optimization.xlsx)
 
-## Business question and scope
+## Reporting scope
 
-Compare consumption against target across site types, energy sources and shifts. Energy cost reflects the workbook rates; emission factors are illustrative, and peak-demand billing is not modeled.
+Energy cost reflects the workbook rates; emission factors are illustrative, and peak-demand billing is not modeled.
 
 **Data:** 1,800 synthetic records. `Record_ID` is a generated unique row identifier. The records do not contain real identifiers or rely on external data connections.
 

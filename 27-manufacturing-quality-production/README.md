@@ -1,10 +1,12 @@
 # 27 · Manufacturing Quality & Production
 
+**Problem solved:** Pinpoints the lines, products and shifts with more defects, production shortfalls or higher estimated scrap costs.
+
 [Download the Excel workbook](./07_Manufacturing_Quality_Production.xlsx)
 
-## Business question and scope
+## Reporting scope
 
-Compare defects, shortfalls and modeled scrap cost by line, product and shift. Modeled scrap cost assumes cost is proportional to defective units. Plan attainment is not OEE and excludes downtime decomposition.
+Modeled scrap cost assumes cost is proportional to defective units. Plan attainment is not OEE and excludes downtime decomposition.
 
 **Data:** 3,800 synthetic records. `Record_ID` is a generated unique row identifier. The records do not contain real identifiers or rely on external data connections.
 

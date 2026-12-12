@@ -1,10 +1,12 @@
 # 24 · Credit Risk & Loan Default
 
+**Problem solved:** Shows which loan risk grades have higher default rates and how much original principal those defaults represent.
+
 [Download the Excel workbook](./04_Credit_Risk_Loan_Default.xlsx)
 
-## Business question and scope
+## Reporting scope
 
-Compare risk grades on both incidence and gross original principal exposure. Default principal is a proxy for exposure, not current outstanding principal, loss given default or expected credit loss.
+Default principal is a proxy for exposure, not current outstanding principal, loss given default or expected credit loss.
 
 **Data:** 3,400 synthetic records. `Record_ID` is a generated unique row identifier. The records do not contain real identifiers or rely on external data connections.
 

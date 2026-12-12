@@ -1,10 +1,10 @@
 # 28 · Customer Segmentation & RFM Analysis
 
+**Problem solved:** Groups shoppers by recency, frequency and spending so the team can choose between loyalty, win-back and second-purchase offers.
+
 [Download the Excel workbook](./08_Customer_Segmentation_RFM.xlsx)
 
-## Business question
-
-Which shoppers should get a loyalty offer, a win-back test, or a nudge to make a second purchase?
+## Reporting scope
 
 The analysis covers **2,768 synthetic retail orders** for **480 fictional shoppers** in 2025. The snapshot is 31 December 2025. Amounts are net of refunds, excluding tax, in INR. The workbook uses Excel 365 only and contains no real customer data, external data connections, Python or SQL dependency.
 

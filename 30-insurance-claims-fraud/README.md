@@ -1,10 +1,12 @@
 # 30 · Insurance Claims & Risk
 
+**Problem solved:** Flags claim groups that warrant earlier manual review, without treating a risk flag as proof of fraud.
+
 [Download the Excel workbook](./10_Insurance_Claims_Risk.xlsx)
 
-## Business question and scope
+## Reporting scope
 
-Compare claims and review exposure by policy type, channel and risk band to plan review capacity. Review flags are rules-based signals for review, not proof of fraud or estimates of fraud losses.
+Review flags are rules-based signals for review, not proof of fraud or estimates of fraud losses.
 
 **Data:** 1,800 synthetic records. `Record_ID` is a generated unique row identifier. The records do not contain real identifiers or rely on external data connections.
 

@@ -1,10 +1,12 @@
 # 33 · Food Delivery Analytics
 
+**Problem solved:** Shows when and where deliveries run late and which cuisines, time slots or channels have higher net order values.
+
 [Download the Excel workbook](./13_Food_Delivery_Analytics.xlsx)
 
-## Business question and scope
+## Reporting scope
 
-Compare delivery reliability and order value by cuisine, daypart and channel. Net order value is customer billing, not the platform’s revenue. There is no customer ID for repeat-purchase cohort analysis.
+Net order value is customer billing, not the platform’s revenue. There is no customer ID for repeat-purchase cohort analysis.
 
 **Data:** 1,800 synthetic records. `Record_ID` is a generated unique row identifier. The records do not contain real identifiers or rely on external data connections.
 

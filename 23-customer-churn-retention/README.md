@@ -1,10 +1,12 @@
 # 23 · Customer Churn & Retention
 
+**Problem solved:** Identifies which plans and contracts have higher churn and how much monthly recurring revenue is at risk.
+
 [Download the Excel workbook](./03_Customer_Churn_Retention.xlsx)
 
-## Business question and scope
+## Reporting scope
 
-Use contract type and plan to compare churn and recurring revenue at risk. This is a cross-section of synthetic subscriber outcomes, not a monthly customer panel or validated churn forecast.
+This is a cross-section of synthetic subscriber outcomes, not a monthly customer panel or validated churn forecast.
 
 **Data:** 3,600 synthetic records. `Record_ID` is a generated unique row identifier. The records do not contain real identifiers or rely on external data connections.
 
