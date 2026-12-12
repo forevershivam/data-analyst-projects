@@ -19,7 +19,7 @@ The analysis covers **2,768 synthetic retail orders** for **480 fictional shoppe
 | Tab | Use |
 |---|---|
 | Dashboard | Eight formula-driven KPIs and two charts. The Home region dropdown filters the customer view. |
-| Pivot Reports | Formula-backed reconciliation views plus two native PivotTables, Region and Campaign. |
+| Pivot Reports | Formula-backed reconciliation views plus three native PivotTables: Segment, Region and Campaign. |
 | Customer RFM | One row per customer, with last purchase, recency, frequency, net spend, bands, segment and campaign. |
 | Rules | The as-of date, scoring thresholds, and one campaign action per segment. |
 | Orders | One row per unique order with typed dates, gross amount and refunds. |

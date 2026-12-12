@@ -41,7 +41,7 @@ Direct produced the highest contribution (₹12,12,929) at a 25.5% margin. Retai
 |---|---|
 | Dashboard | Channel and region dropdowns, four KPI cards, supplementary gross sales/refund totals, and two editable charts. |
 | Trend Build | Filtered monthly and category summaries; formula-driven with SUMIFS. |
-| Pivot Reports | Two native PivotTables for Region and Category. These are separate from the dashboard dropdowns. |
+| Pivot Reports | Three native PivotTables for Channel, Region and Category. These are separate from the dashboard dropdowns. |
 | Margin Build | Order-level margin bridge with visible line-level formulas. |
 | Orders | Synthetic source inputs in the SyntheticOrders Excel table. |
 | Checks | Nine baseline controls for row coverage, refunds and the margin bridge. |
