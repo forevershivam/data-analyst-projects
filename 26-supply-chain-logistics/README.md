@@ -34,7 +34,7 @@ All filters set to **All**. Amounts and other units follow the workbook labels.
 | Dashboard | Four dropdown filters, eight KPIs and six Excel charts. |
 | Raw Data | Unmodified synthetic inputs for this workbook. |
 | Analysis Data | Input columns A:L plus visible calculated columns M:Q. |
-| Pivot Reports | Native PivotTables; monthly PivotTable slicers are separate from dashboard dropdowns. |
+| Pivot Reports | Nine native PivotTables. Monthly PivotTable slicers are separate from dashboard dropdowns. |
 | Chart Data | The dashboard’s chart series and their formulas. |
 | Project Guide | Assumptions, refresh workflow, control totals and observations. |
 

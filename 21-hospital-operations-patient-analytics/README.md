@@ -13,7 +13,7 @@ The workbook contains 12,000 synthetic encounters and fictional visit/patient ID
 | Sheet | Use |
 |---|---|
 | Dashboard | Review operational and collection KPIs and monthly charts. |
-| Pivot Reports | Explore the Native Excel PivotTables. |
+| Pivot Reports | Three native PivotTables: Department, Visit Type and Status. |
 | Visit Data | Source table: date, department, visit type, status, wait, stay and billing fields. |
 | Chart Data | Visible formulas linking monthly PivotTable results to KPIs and charts. |
 | Quality Checks | View source totals and the workbook's eight reconciliation checks. |
